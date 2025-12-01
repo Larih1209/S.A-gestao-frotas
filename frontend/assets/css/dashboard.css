@@ -264,3 +264,321 @@ body{
     font-size: 0.9rem;
     color: #666;
 }
+
+.table-container{
+    background-color: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0, 0.8);
+}
+
+.date-table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.date-table th{
+    background-color: #f8f9fa;
+    padding: 20px;
+    text-align: left;
+    font-weight: 600;
+    color: #333;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.date-table td{
+    padding: 20px;
+    color: #666;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.date-table tr:hover{
+    background-color: #f8f9fa;
+}
+
+.vehicles-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.vehicle-card{
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0, 0.8);
+    transition: transform 0.3s ease;
+}
+
+.vehicle-card:hover{
+    transform: translateY(-5px);
+}
+
+.vehicle-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.vehicle-title{
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: #333;
+}
+.vehicle-status {
+    padding: 5px 10px; 
+    border-radius: 20px; 
+    font-size: 0.8rem;
+    font-weight: 500;
+    }
+
+    .vehicle-status.disponivel {
+    background: #d4edda; 
+    color: #155724; 
+    }
+
+    .vehicle-status.indisponivel {
+    background: #f8d7da; 
+    color: #721c24; 
+    }
+
+    .vehicle-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 10px; 
+    margin-bottom: 15px;
+    }
+
+    .vehicle-info-item {
+    display: flex;
+    align-items: center; 
+    gap: 8px; 
+    font-size: 0.9rem; 
+    color: #666; 
+    }
+
+    .vehicle-info-item i {
+    color: #667eea; 
+    width: 16px; 
+    }
+
+    /* ========================================
+    SISTEMA DE MODAIS
+    ======================================== */
+
+    .modal {
+    display: none; 
+    position: fixed; 
+    z-index: 1000; 
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); 
+    backdrop-filter: blur(5px); 
+    }
+    
+    .modal-content {
+    background: white; 
+    margin: 5% auto; 
+    padding: 0;
+    border-radius: 15px; 
+    width: 90%; 
+    max-width: 600px; 
+    max-height: 90vh; 
+    overflow-y: auto; 
+    animation: modalSlideIn 0.3s ease-out; 
+    }
+
+    .modal-header {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 25px 30px; 
+    border-bottom: 1px solid #dee2e6; 
+    }
+
+    .modal-header h2 {
+    color: #333;
+    font-weight: 600; 
+    }
+
+    .close {
+    font-size: 2rem; 
+    font-weight: bold;
+    cursor: pointer;
+    color: #aaa; 
+    transition: color 0.3s ease; 
+    }
+
+    .close:hover {
+    color: #333; 
+    }
+    
+    .modal form {
+    padding: 30px; 
+    }
+
+    .form-group {
+    margin-bottom: 20px; 
+    }
+
+    .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 20px; 
+    }
+
+    .form-group label {
+    display: block; 
+    margin-bottom: 8px; 
+    font-weight: 600; 
+    color: #333;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+    width: 100%; 
+    padding: 12px; 
+    border: 2px solid #e1e5e9;
+    border-radius: 8px; 
+    font-size: 1rem;
+    transition: border-color 0.3s ease; 
+    background: #f8f9fa; 
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+    outline: none; 
+    border-color: #667eea;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    }
+
+    .modal-actions {
+    display: flex;
+    justify-content: flex-end; 
+    gap: 15px; 
+    margin-top: 30px;
+    }
+    /* ========================================
+    BADGES DE STATUS
+    ======================================== */
+    /* Badge genérico de status */
+
+    .status-badge {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    }
+
+    .status-agendada {
+    background: #cce5ff; 
+    color: #0066cc;
+    }
+   
+    .status-em_andamento {
+    background: #fff3cd;
+    color: #856404;
+    }
+  
+    .status-concluida {
+    background: #d4edda;
+    color: #155724;
+    }
+   
+    .status-cancelada {
+    background: #f8d7da;
+    color: #721c24; 
+    }
+    /* ========================================
+    BOTÕES DE AÇÃO
+    ======================================== */
+    /* Botão genérico de ação */
+
+    .action-btn {
+    padding: 6px 12px; 
+    border: none;
+    border-radius: 6px; 
+    cursor: pointer;
+    font-size: 0.8rem; 
+    margin-right: 5px; 
+    transition: all 0.3s ease; 
+    }
+    
+    .btn-edit {
+    background: #17a2b8;
+    color: white;
+    }
+    
+    .btn-edit:hover {
+    background: #138496; 
+    }
+    
+    .btn-delete {
+    background: #dc3545; 
+    color: white;
+    }
+   
+    .btn-delete:hover {
+    background: #c82333;
+    }
+    /* ========================================
+    ANIMAÇÕES
+    ======================================== */
+    /* Animação de entrada do modal */
+
+    @keyframes modalSlideIn {
+    from {
+    opacity: 0; 
+    transform: translateY(-50px); 
+    }
+    to {
+    opacity: 1;
+    transform: translateY(0);
+    }
+    }
+    /* ========================================
+    RESPONSIVIDADE MOBILE
+    ======================================== */
+    /* Ajustes para telas pequenas (tablets e celulares) */
+
+    @media (max-width: 768px) {
+   
+    .sidebar {
+    width: 100%; 
+    position: relative; 
+    height: auto; 
+    }
+    
+    .main-content {
+    margin-left: 0; 
+    padding: 20px; 
+    }
+    
+    .section-header {
+    flex-direction: column;
+    align-items: flex-start; 
+    gap: 15px; 
+    }
+    
+    .stats-grid {
+    grid-template-columns: 1fr;
+    }
+    
+    .form-row {
+    grid-template-columns: 1fr;
+    }
+    
+    .modal-content {
+    width: 95%; 
+    margin: 10% auto; 
+    }
+    
+    .vehicles-grid {
+    grid-template-columns: 1fr;
+    }
+    }
